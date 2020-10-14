@@ -1,4 +1,4 @@
-This is a documentation on what tools you can use for showing models on the web.
+This is a documentation on what tools you can use for showing 3D models on the web.
 
 <h2>Model viewer</h2>
 Model viewer is a tool developed by google to load and show 3d models in web applications.
