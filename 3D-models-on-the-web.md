@@ -41,7 +41,8 @@ _And the following to maximize compatibility._
 
 <br>
 
-* Then all you have to do is add the model viewer component with your own 3D model in src, run your server and you have your 3D model on the web!
+* Then all you have to do is add the model viewer component below with your own 3D model in src, run your server and you have your 3D model on the web!<br>
+some more attributes to add functionalties to you model viewer like rotating the camera or using other lighting can be found [[here|https://modelviewer.dev/]].
 
 `<model-viewer src="https://cdn.glitch.com/36cb8393-65c6-408d-a538-055ada20431b/Astronaut.glb?1542147958948"`<br>
               `alt="A 3D model of an astronaut">`<br>
