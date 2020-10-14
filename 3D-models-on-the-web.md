@@ -3,7 +3,8 @@ This is a documentation on what tools you can use for showing 3D models on the w
 <h2>Model viewer</h2>
 Model viewer is a tool developed by google to load and show 3d models in web applications.
 
-_Model viewer works with all popular modern browsers and all you need to run it is a simple html5 server_
+_Model viewer works with all popular modern browsers and all you need to run it is a simple html5 server._<br>
+_this installation is based on the V1.2.1 of model viewer but will most likely work on future versions._
 
 It is a very easy to use tool, a comprehensive guide on how to use it can be found [[here|https://codelabs.developers.google.com/codelabs/model-viewer/index.html?index=..%2F..index#0]] and all the attributes and properties can be found [[here|https://modelviewer.dev/]].
 
