@@ -6,7 +6,9 @@ I want to make a comment and replies system so users can give feedback on the 3D
 ## Tools
 
 * To make a comment and reply system you will need a database of some kind to save all the comments and load then in on page load. 
-We can use **Mysql** for this.
+You can use **Mysql** for this.
+
+
 
 
 
