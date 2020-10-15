@@ -48,3 +48,12 @@ some more attributes to add functionalties to you model viewer like rotating the
 `<model-viewer src="https://cdn.glitch.com/36cb8393-65c6-408d-a538-055ada20431b/Astronaut.glb?1542147958948"`<br>
               `alt="A 3D model of an astronaut">`<br>
 `</model-viewer>`
+
+<br>
+<br>
+
+<h3>making a working "add hotspot" button</h3>
+Next i want to add a working add hotspot button as seen [[here|https://modelviewer.dev/examples/tester.html]] so site visitors can add annotations to the models.
+although this is not an official feature of model viewer it can be done like in the tester example.
+<br>
+[[this|https://github.com/google/model-viewer/blob/93ee481548c64da745af04be2e55f2a04f73f8f5/packages/modelviewer.dev/src/tester.ts]] is the javascript with the function that the "add hotspot" button calls and [[here|https://github.com/google/model-viewer/issues/1233]] someone else tries to add this feature with some help from a model-viewer developer.
